@@ -6,6 +6,7 @@
 - concerns : 관심
 - instances : 인스턴스
 - React : React
+- mount : 마운트
 - owner : 소유자
 - ownee :
 - owner-ownee relationship : 소유 관계
@@ -17,3 +18,4 @@
 - Synthetic : 
 - prop, props : 프로퍼티
 - UI : UI
+- unmount : 마운트 해제
