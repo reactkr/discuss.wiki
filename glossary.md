@@ -9,4 +9,6 @@
 - state : 상태
 - stateful : 상태기반
 - stateless : 
+- Synthetic : 
+- prop, props : 프로퍼티
 - UI : UI
