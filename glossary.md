@@ -2,6 +2,7 @@
 
 - components : 컴포넌트
 - composability : 
+- Composition : 
 - concerns : 관심
 - React : React
 - reactive : 반응적
