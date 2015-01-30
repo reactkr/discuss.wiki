@@ -16,6 +16,6 @@
 - stateful : 상태기반
 - stateless : 
 - Synthetic : 
-- prop, props : 프로퍼티
+- prop, props : props
 - UI : UI
 - unmount : 마운트 해제
