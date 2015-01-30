@@ -8,6 +8,7 @@
 - React : React
 - owner : 소유자
 - ownee :
+- owner-ownee relationship : 소유 관계
 - reactive : 반응적
 - reconciliation :
 - state : 상태
