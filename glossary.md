@@ -4,7 +4,10 @@
 - composability : 조합가능성
 - Composition : 조합
 - concerns : 관심
+- instances : 인스턴스
 - React : React
+- owner : 소유자
+- ownee :
 - reactive : 반응적
 - reconciliation :
 - state : 상태
