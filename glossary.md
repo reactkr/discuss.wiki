@@ -10,7 +10,7 @@
 - ownee :
 - owner-ownee relationship : 소유 관계
 - reactive : 반응적
-- reconciliation :
+- reconciliation : 조정
 - state : 상태
 - stateful : 상태기반
 - stateless : 
