@@ -21,3 +21,4 @@
 - Synthetic : 
 - UI : UI
 - unmount : 마운트 해제
+- wrapper : 래퍼
