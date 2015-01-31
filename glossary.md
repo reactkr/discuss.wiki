@@ -15,6 +15,7 @@
 - owner-ownee relationship : 소유 관계
 - reactive : 반응적
 - reconciliation : 조정
+- specs : 명세
 - state : state
 - stateful : 상태기반
 - stateless : 
