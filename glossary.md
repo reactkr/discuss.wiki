@@ -5,6 +5,7 @@
 - Composition : 조합
 - concerns : 관심
 - instances : 인스턴스
+- elements : 
 - JavaScript : JavaScript (S는 대문자 입니다.)
 - prop, props : props
 - React : React
