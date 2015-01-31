@@ -17,6 +17,7 @@
 - owner : 소유자
 - ownee :
 - owner-ownee relationship : 소유 관계
+- object : 객체
 - reactive : 반응적
 - reconciliation : 조정
 - specs : 명세
