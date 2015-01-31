@@ -9,10 +9,12 @@
 - DOM : DOM
 - instances : 인스턴스
 - elements : 
+- function : 함수
 - HTML : HTML
 - JavaScript : JavaScript (S는 대문자 입니다.)
 - prop, props : props
 - React : React
+- method : 메서드, 메소드 (통일 필요)
 - mount : 마운트
 - owner : 소유자
 - ownee :
