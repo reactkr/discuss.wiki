@@ -4,8 +4,10 @@
 - composability : 조합가능성
 - Composition : 조합
 - concerns : 관심
+- DOM : DOM
 - instances : 인스턴스
 - elements : 
+- HTML : HTML
 - JavaScript : JavaScript (S는 대문자 입니다.)
 - prop, props : props
 - React : React
