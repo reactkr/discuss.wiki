@@ -26,5 +26,6 @@
 - stateless : 
 - Synthetic : 
 - UI : UI
+- update : 업데이트
 - unmount : 마운트 해제
 - wrapper : 래퍼
