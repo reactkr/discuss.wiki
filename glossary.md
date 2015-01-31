@@ -14,6 +14,7 @@
 - JavaScript : JavaScript (S는 대문자 입니다.)
 - prop, props : props
 - React : React
+- reactive : 반응적인
 - method : 메서드, 메소드 (통일 필요)
 - mount : 마운트
 - owner : 소유자
