@@ -13,17 +13,16 @@
 - function : 함수
 - HTML : HTML
 - JavaScript : JavaScript (S는 대문자 입니다.)
-- prop, props : props
-- React : React
-- reactive : 반응적인
-- method : 메서드, 메소드 (통일 필요)
-- mount : 마운트
 - owner : 소유자
 - ownee :
 - owner-ownee relationship : 소유 관계
 - object : 객체
+- prop, props : props
+- React : React
 - reactive : 반응적
 - reconciliation : 조정
+- method : 메서드, 메소드 (통일 필요)
+- mount : 마운트
 - specs : 명세
 - state : state
 - stateful : 상태기반
