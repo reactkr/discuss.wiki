@@ -3,6 +3,7 @@
 - application : 애플리케이션
 - attribute : 어트리뷰트
 - argument : 인자
+- bubbled : 
 - components : 컴포넌트
 - composability : 조합가능성
 - Composition : 조합
