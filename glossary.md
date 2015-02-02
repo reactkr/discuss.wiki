@@ -8,6 +8,7 @@
 - composability : 조합가능성
 - Composition : 조합
 - concerns : 관심
+- Controlled : 관리되는
 - DOM : DOM
 - elements : 
 - function : 함수
