@@ -38,4 +38,5 @@
 - UI : UI
 - update : 업데이트
 - unmount : 마운트 해제
+- wiki : Wiki
 - wrapper : 래퍼
