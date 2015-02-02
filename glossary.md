@@ -4,6 +4,7 @@
 - attribute : 어트리뷰트
 - argument : 인자
 - bubbled : 일어난
+- command-line : 커맨드 라인
 - components : 컴포넌트
 - composability : 조합가능성
 - Composition : 조합
