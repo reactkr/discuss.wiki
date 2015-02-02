@@ -20,7 +20,8 @@
 - prop, props : props
 - React : React
 - reactive : 반응적
-- reconciliation : 조정
+- reconciliation : reconciliation
+- reconcile : 비교조정하다
 - method : 메서드, 메소드 (통일 필요)
 - mount : 마운트
 - specs : 명세
