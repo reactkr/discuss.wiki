@@ -8,12 +8,13 @@
 - Composition : 조합
 - concerns : 관심
 - DOM : DOM
-- instances : 인스턴스
-- interactive : 상호작용하다
 - elements : 
 - function : 함수
 - HTML : HTML
+- instances : 인스턴스
+- interactive : 상호작용하다
 - JavaScript : JavaScript (S는 대문자 입니다.)
+- listening : 감시
 - owner : 소유자
 - ownee :
 - owner-ownee relationship : 소유 관계
