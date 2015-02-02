@@ -36,6 +36,7 @@
 - stateless : 
 - Synthetic : 
 - UI : UI
+- user : 사용자
 - update : 업데이트
 - unmount : 마운트 해제
 - wiki : Wiki
