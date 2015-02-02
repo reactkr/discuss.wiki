@@ -9,6 +9,7 @@
 - concerns : 관심
 - DOM : DOM
 - instances : 인스턴스
+- interactive : 상호작용하다
 - elements : 
 - function : 함수
 - HTML : HTML
