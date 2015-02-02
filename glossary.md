@@ -22,6 +22,7 @@
 - reactive : 반응적
 - reconciliation : reconciliation
 - reconcile : 비교조정하다
+- root : 최상위
 - method : 메서드, 메소드 (통일 필요)
 - mount : 마운트
 - specs : 명세
