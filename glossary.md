@@ -42,3 +42,6 @@
 - unmount : 마운트 해제
 - wiki : Wiki
 - wrapper : 래퍼
+- helper : 헬퍼
+- immutable (immutability) : 불변의, 불변성(의)
+- idea : 아이디어
