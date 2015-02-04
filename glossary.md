@@ -9,7 +9,7 @@
 - composability : 조합가능성
 - Composition : 조합
 - concerns : 관심
-- Controlled : 관리되는
+- Controlled : 제어되는
 - DOM : DOM
 - elements : 
 - function : 함수
@@ -38,6 +38,7 @@
 - UI : UI
 - user : 사용자
 - update : 업데이트
+- uncontrolled : 제어되지 않는
 - unmount : 마운트 해제
 - wiki : Wiki
 - wrapper : 래퍼
