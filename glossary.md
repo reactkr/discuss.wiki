@@ -45,3 +45,5 @@
 - helper : 헬퍼
 - immutable (immutability) : 불변의, 불변성(의)
 - idea : 아이디어
+- deep copy : 깊은 복사
+- copy : 카피 (상태, 버전을 나타내는 명사로 사용되었을때)
