@@ -11,7 +11,7 @@
 - concerns : 관심
 - Controlled : 제어되는
 - DOM : DOM
-- elements : 
+- elements : 엘리먼트
 - function : 함수
 - HTML : HTML
 - instances : 인스턴스
