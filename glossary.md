@@ -1,4 +1,5 @@
 번역 시 용어가 어느정도 통일되어야 할 필요가 있으므로, 이 Glossary의 번역 정의를 참고해 번역해 주세요.
+ABC순 입니다!
 
 - application : 애플리케이션
 - attribute : 어트리뷰트
@@ -10,10 +11,15 @@
 - Composition : 조합
 - concerns : 관심
 - Controlled : 제어되는
+- copy : 카피 (상태, 버전을 나타내는 명사로 사용되었을때)
 - DOM : DOM
+- deep copy : 깊은 복사
 - elements : 엘리먼트
 - function : 함수
+- helper : 헬퍼
 - HTML : HTML
+- immutable (immutability) : 불변의, 불변성(의)
+- idea : 아이디어
 - instances : 인스턴스
 - interactive : 상호작용하다
 - JavaScript : JavaScript (S는 대문자 입니다.)
@@ -30,6 +36,7 @@
 - root : 최상위
 - method : 메서드, 메소드 (통일 필요)
 - mount : 마운트
+- shallow copy : 얕은 복사
 - specs : 명세
 - state : state
 - stateful : 상태기반
@@ -42,9 +49,3 @@
 - unmount : 마운트 해제
 - wiki : Wiki
 - wrapper : 래퍼
-- helper : 헬퍼
-- immutable (immutability) : 불변의, 불변성(의)
-- idea : 아이디어
-- deep copy : 깊은 복사
-- shallow copy : 얕은 복사
-- copy : 카피 (상태, 버전을 나타내는 명사로 사용되었을때)
