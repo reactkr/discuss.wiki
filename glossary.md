@@ -41,7 +41,7 @@ ABC순 입니다!
 - state : state
 - stateful : 상태기반
 - stateless : 
-- Synthetic : 
+- Synthetic : 통합적인
 - UI : UI
 - user : 사용자
 - update : 업데이트
