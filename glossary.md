@@ -29,6 +29,7 @@ ABC순 입니다!
 - owner-ownee relationship : 소유 관계
 - object : 객체
 - prop, props : props
+- propagation : 전달
 - React : React
 - reactive : 반응적
 - reconciliation : reconciliation
