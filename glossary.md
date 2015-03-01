@@ -39,7 +39,7 @@ ABC순 입니다!
 - mount : 마운트
 - shallow copy : 얕은 복사
 - specs : 명세
-- state : state
+- state : 상태
 - stateful : 상태기반
 - stateless : 
 - string : 스트링, 문자열 (통일 필요)
@@ -49,5 +49,5 @@ ABC순 입니다!
 - update : 업데이트
 - uncontrolled : 제어되지 않는
 - unmount : 마운트 해제
-- wiki : Wiki
+- wiki : wiki
 - wrapper : 래퍼
